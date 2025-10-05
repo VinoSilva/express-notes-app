@@ -1,0 +1,15 @@
+->setup mongo cluster
+->explaination of code
+->.env
+->restructure folders
+->note route handlers
+->test setup
+->write first test
+->fetch all -> router -> handler -> test -> handler 
+->create -> router -> handler -> test -> handler 
+->get -> router -> handler -> test -> handler 
+->update -> router -> handler -> test -> handler 
+->delete -> router -> handler -> test -> handler 
+->more tests -> fetch,create,get,update,delete
+->validator -> create,get,update,delete
+->paramsWithId ->create,get,update,delete
